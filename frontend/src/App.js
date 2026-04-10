@@ -21,7 +21,7 @@ import Chatbot from './pages/Chatbot';
  */
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       {/* Sticky offline notification banner */}
       <OfflineBanner />
 

@@ -5,11 +5,11 @@
 -- the Spring Boot backend.
 -- =============================================================
 
-CREATE DATABASE IF NOT EXISTS quizcap_db
-    CHARACTER SET utf8mb4
-    COLLATE utf8mb4_unicode_ci;
-
-USE quizcap_db;
+--CREATE DATABASE IF NOT EXISTS quizcap_db
+--    CHARACTER SET utf8mb4
+--    COLLATE utf8mb4_unicode_ci;
+--
+--USE quizcap_db;
 
 -- ---------------------------------------------------------------
 -- 1. USERS
